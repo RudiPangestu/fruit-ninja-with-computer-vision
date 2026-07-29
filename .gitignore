@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Node (project ini tidak punya dependency, tapi jaga-jaga)
+node_modules/
+npm-debug.log*
+
+# Editor
+.vscode/
+.idea/
